@@ -24,4 +24,4 @@ extensions=$(cat "$exclusions_file")
 echo "Excluding these filetypes from compression: $extensions";
 
 # Corrected zip command
-zip -r -8 -n "$extensions" "$destination" "$source"
+zip -r -8 --latest-time -n "$extensions" "$destination" "$source"
